@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1767585729894,
+    "username": "luca",
+    "password": "$2b$10$vSLLnsvpioIqnWBOI7xT5uNaKqJykRoGIVj8KBsy8xIb9y7Y6N0cK"
+  },
+  {
+    "id": 1767663006406,
+    "username": "alice",
+    "password": "$2b$10$324fkO2VPHLw0Y6V/wrjWe2cWhkUiZYIuFsBeBv4crO7M83Y/rkRi"
+  },
+  {
+    "id": 1767664587133,
+    "username": "Amy",
+    "password": "$2b$10$AyZIkjm2Pw.bJr6yjuOOs.GR2lGd/OE1a3jZ71ismRW3GjWJRljpG"
+  },
+  {
+    "id": 1767665344663,
+    "username": "wang",
+    "password": "$2b$10$jkjDiNFKP0aPTE47angmouiBUgS2qyoE5YN2HQSEsZRZ6hWeRnFka"
+  },
+  {
+    "id": 1767686256911,
+    "username": "five",
+    "password": "$2b$10$oeuxEuAeLv7C09CsQDk3J.0c7Y8CNARP.MYsvdcJmzVDoKFcvosRm"
+  },
+  {
+    "id": 1767834963261,
+    "username": "six",
+    "password": "$2b$10$kd3lRedMlC9nz3Vc7wkrneH1ZjoRU7wa/yMcrWbWG2wuJDkM4RKcy"
+  },
+  {
+    "id": 1768120338652,
+    "username": "seven",
+    "password": "$2b$10$4F7Fns6lmAO3hZ.VTOiXbu3VSCHS1pEhANx7HC3pJWHiZ0D/XOwXy"
+  }
+]
